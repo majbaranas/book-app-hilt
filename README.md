@@ -23,6 +23,6 @@ Ce projet fait partie du Devoir N°3 du module Kotlin (M202) et démontre:
 2. Ouvrir avec Android Studio
 3. Synchroniser avec Gradle
 4. Exécuter sur un émulateur ou appareil
-
+5. 
 ## 👨‍💻 Auteur
-Votre Nom - Développement Mobile
+Anas Majbar - Développement Mobile
