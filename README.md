@@ -18,4 +18,11 @@ Ce projet fait partie du Devoir N°3 du module Kotlin (M202) et démontre:
 - RecyclerView
 - Gradle
 
-## 📁 Structure
+## 🚀 Installation
+1. Cloner le repository
+2. Ouvrir avec Android Studio
+3. Synchroniser avec Gradle
+4. Exécuter sur un émulateur ou appareil
+
+## 👨‍💻 Auteur
+Votre Nom - Développement Mobile
